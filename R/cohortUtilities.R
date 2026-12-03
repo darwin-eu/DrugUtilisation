@@ -64,7 +64,7 @@ subsetTables <- function(cdm, conceptSet, name, subsetCohort, subsetCohortId) {
       "cohort_definition_id", "subject_id", "cohort_start_date",
       "cohort_end_date"
     ) |>
-    dplyr::compute(temporary = FALSE, name = name)
+    dplyr::compute(name = name)
 
   # exclude records
   cli::cli_inform(c("i" = "Checking whether any record needs to be dropped."))

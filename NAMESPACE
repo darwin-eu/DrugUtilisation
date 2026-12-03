@@ -22,11 +22,14 @@ export(bind)
 export(cohortCodelist)
 export(cohortCount)
 export(cohortGapEra)
+export(doseCohort)
 export(erafyCohort)
 export(exportSummarisedResult)
 export(generateAtcCohortSet)
+export(generateDoseCohortSet)
 export(generateDrugUtilisationCohortSet)
 export(generateIngredientCohortSet)
+export(getCommonIngredient)
 export(groupColumns)
 export(importSummarisedResult)
 export(mockDrugUtilisation)
@@ -60,20 +63,24 @@ export(tableIndication)
 export(tableProportionOfPatientsCovered)
 export(tableTreatment)
 export(tidy)
-importFrom(omopgenerics,additionalColumns)
-importFrom(omopgenerics,attrition)
-importFrom(omopgenerics,bind)
-importFrom(omopgenerics,cohortCodelist)
-importFrom(omopgenerics,cohortCount)
-importFrom(omopgenerics,exportSummarisedResult)
-importFrom(omopgenerics,groupColumns)
-importFrom(omopgenerics,importSummarisedResult)
-importFrom(omopgenerics,settings)
-importFrom(omopgenerics,settingsColumns)
-importFrom(omopgenerics,strataColumns)
-importFrom(omopgenerics,suppress)
-importFrom(omopgenerics,tidy)
-importFrom(rlang,"%||%")
-importFrom(rlang,":=")
-importFrom(rlang,.data)
-importFrom(rlang,.env)
+importFrom(omopgenerics,
+  additionalColumns,
+  attrition,
+  bind,
+  cohortCodelist,
+  cohortCount,
+  exportSummarisedResult,
+  groupColumns,
+  importSummarisedResult,
+  settings,
+  settingsColumns,
+  strataColumns,
+  suppress,
+  tidy
+)
+importFrom(rlang,
+  "%||%",
+  ":=",
+  .data,
+  .env
+)

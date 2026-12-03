@@ -38,6 +38,8 @@ reference:
   - generateDrugUtilisationCohortSet
   - generateIngredientCohortSet
   - generateAtcCohortSet
+  - generateDoseCohortSet
+  - doseCohort
   - erafyCohort
   - cohortGapEra
 - subtitle: Apply inclusion criteria to drug cohorts
@@ -103,6 +105,7 @@ reference:
 - subtitle: Daily dose documentation
   desc: Functions to assess coverage for the diferent ingredients and document how daily dose is calculated
 - contents:
+  - getCommonIngredient
   - patternsWithFormula
   - patternTable
   - addDailyDose
