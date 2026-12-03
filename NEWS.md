@@ -1,4 +1,8 @@
 
+# DrugUtilisation 1.4.0
+
+* Create dose cohort functions (`generateDoseCohortSet()` and `doseCohort()`) by @catalamarti in #761
+
 # DrugUtilisation 1.3.1
 
 * Add restrictIncident parameter for intersect functions by @catalamarti in #785
