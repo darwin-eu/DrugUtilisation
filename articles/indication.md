@@ -84,10 +84,10 @@ cdm[["acetaminophen_users"]] |>
 #> Rows: ??
 #> Columns: 5
 #> $ cohort_definition_id <int> 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…
-#> $ subject_id           <int> 40, 95, 202, 289, 489, 545, 639, 830, 830, 962, 9…
-#> $ cohort_start_date    <date> 1972-02-28, 1973-11-04, 2014-11-18, 1961-01-04, …
-#> $ cohort_end_date      <date> 1972-03-06, 1973-11-11, 2014-12-02, 1961-01-18, …
-#> $ indication_m30_to_0  <chr> "none", "bronchitis", "none", "none", "none", "no…
+#> $ subject_id           <int> 18, 160, 227, 245, 374, 374, 455, 528, 573, 616, …
+#> $ cohort_start_date    <date> 1995-06-25, 2016-08-05, 2005-10-20, 2015-09-20, …
+#> $ cohort_end_date      <date> 1995-09-23, 2016-09-04, 2005-10-27, 2015-10-20, …
+#> $ indication_m30_to_0  <chr> "none", "none", "bronchitis", "none", "bronchitis…
 ```
 
 We can see that individuals are classified as having sinusistis (without
@@ -100,7 +100,7 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_m30_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpB324sG/file25303d1292e6.duckdb]
 #>   indication_m30_to_0          n
 #>   <chr>                    <dbl>
 #> 1 bronchitis                2527
@@ -129,14 +129,14 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_m30_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpB324sG/file25303d1292e6.duckdb]
 #>   indication_m30_to_0          n
 #>   <chr>                    <dbl>
 #> 1 bronchitis                2527
 #> 2 sinusitis                   18
 #> 3 unknown                  11344
-#> 4 bronchitis and sinusitis     3
-#> 5 none                         7
+#> 4 none                         7
+#> 5 bronchitis and sinusitis     3
 ```
 
 We can add indications for multiple time windows. Unsurprisingly we find
@@ -156,7 +156,7 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_0_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpB324sG/file25303d1292e6.duckdb]
 #>   indication_0_to_0     n
 #>   <chr>             <dbl>
 #> 1 bronchitis         2524
@@ -167,7 +167,7 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_m30_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpB324sG/file25303d1292e6.duckdb]
 #>   indication_m30_to_0          n
 #>   <chr>                    <dbl>
 #> 1 bronchitis                2527
@@ -179,7 +179,7 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_m365_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpB324sG/file25303d1292e6.duckdb]
 #>   indication_m365_to_0         n
 #>   <chr>                    <dbl>
 #> 1 bronchitis                2615

@@ -42,7 +42,7 @@
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../logo.png" class="logo" alt=""><h1>Run benchmark of drug utilisation cohort generation</h1>
-      <small class="dont-index">Source: <a href="https://github.com/darwin-eu/DrugUtilisation/blob/main/R/benchmarkDrugUtilisation.R" class="external-link"><code>R/benchmarkDrugUtilisation.R</code></a></small>
+      <small class="dont-index">Source: <a href="https://github.com/darwin-eu/DrugUtilisation/blob/v1.4.0/R/benchmarkDrugUtilisation.R" class="external-link"><code>R/benchmarkDrugUtilisation.R</code></a></small>
       <div class="d-none name"><code>benchmarkDrugUtilisation.Rd</code></div>
     </div>
 
@@ -105,7 +105,7 @@ benchmark. If NULL no sample is applied.</p></dd>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> Creating local <span style="color: #0000BB;">&lt;cdm_reference&gt;</span> object.</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">ℹ</span> Inserting <span style="color: #0000BB;">&lt;cdm_reference&gt;</span> into <span style="color: #0000BB;">duckdb</span>.</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> duckdb keeps downloaded extensions and secrets in a temporary directory:</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">ℹ</span> /tmp/RtmpCZVeE5/duckdb</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">ℹ</span> /tmp/Rtmp5VZNbh/duckdb</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> This is removed when the R session ends.</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">•</span> Extensions are re-downloaded each session.</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BBBB;">•</span> Secrets are lost.</span>
@@ -114,17 +114,17 @@ benchmark. If NULL no sample is applied.</p></dd>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">ℹ</span> See ?duckdb_storage for details and alternatives.</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="va">timings</span> <span class="op">&lt;-</span> <span class="fu">benchmarkDrugUtilisation</span><span class="op">(</span><span class="va">cdm</span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:08</span> Benchmark get necessary concepts</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:08</span> Benchmark generateDrugUtilisation</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:10</span> Benchmark generateDrugUtilisation with numberExposures and</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:29</span> Benchmark get necessary concepts</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:29</span> Benchmark generateDrugUtilisation</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:31</span> Benchmark generateDrugUtilisation with numberExposures and</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> daysPrescribed</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:11</span> Benchmark require</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:12</span> Benchmark generateIngredientCohortSet</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:15</span> Benchmark summariseDrugUtilisation</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:18</span> Benchmark summariseDrugRestart</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:19</span> Benchmark summariseProportionOfPatientsCovered</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:19</span> Benchmark summariseTreatment</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:00:22</span> Benchmark drop created tables</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:33</span> Benchmark require</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:34</span> Benchmark generateIngredientCohortSet</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:37</span> Benchmark summariseDrugUtilisation</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:40</span> Benchmark summariseDrugRestart</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:41</span> Benchmark summariseProportionOfPatientsCovered</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:42</span> Benchmark summariseTreatment</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #0000BB;">03-12-2026 10:07:44</span> Benchmark drop created tables</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="va">timings</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 10 × 13</span></span>
