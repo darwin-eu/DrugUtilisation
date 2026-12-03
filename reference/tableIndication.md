@@ -97,10 +97,8 @@ result <- cdm$cohort1 |>
 #> ℹ Summarising indications.
 
 tableIndication(result)
-#> cdm_name, cohort_name, variable_name, window_name, censor_date,
-#> cohort_table_name, in_observation, index_date, indication_cohort_name,
-#> mutually_exclusive, and unknown_indication_table are missing in `columnOrder`,
-#> will be added last.
+#> cdm_name, cohort_name, and variable_name are missing in `columnOrder`, will be
+#> added last.
 
 
   

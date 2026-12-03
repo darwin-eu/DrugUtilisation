@@ -212,9 +212,8 @@ resulting table according to the user preferences.
 
 results |>
   tableDrugRestart()
-#> cdm_name, cohort_name, variable_name, follow_up_days, censor_date,
-#> cohort_table_name, incident, restrict_to_first_discontinuation, and
-#> switch_cohort_table are missing in `columnOrder`, will be added last.
+#> cdm_name, cohort_name, and variable_name are missing in `columnOrder`, will be
+#> added last.
 ```
 
 [TABLE]
@@ -254,19 +253,19 @@ cdm$metformin |>
     censorDate = NULL
   )
 #> # A query:  ?? x 7
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>    cohort_definition_id subject_id cohort_start_date cohort_end_date
 #>                   <int>      <int> <date>            <date>         
-#>  1                    1        103 2010-11-18        2014-07-23     
-#>  2                    1         59 2019-09-08        2020-06-19     
-#>  3                    1        116 2016-12-01        2017-06-29     
-#>  4                    1         98 2014-07-10        2016-02-06     
-#>  5                    1        129 2020-01-10        2020-08-31     
-#>  6                    1        121 2019-05-17        2019-11-13     
-#>  7                    1        128 2021-08-20        2021-08-20     
-#>  8                    1         19 2009-03-10        2011-04-27     
-#>  9                    1         99 2020-03-12        2020-04-10     
-#> 10                    1          4 2009-05-01        2009-11-27     
+#>  1                    1         54 1987-06-05        1990-04-03     
+#>  2                    1         54 1990-06-01        1990-06-26     
+#>  3                    1        143 2020-11-20        2020-11-21     
+#>  4                    1        183 1999-12-27        2003-01-03     
+#>  5                    1         66 2006-09-07        2006-09-25     
+#>  6                    1         98 2014-07-10        2016-02-06     
+#>  7                    1         98 2016-05-09        2017-03-17     
+#>  8                    1        124 2021-07-09        2022-08-07     
+#>  9                    1         69 2020-04-28        2020-10-03     
+#> 10                    1         20 2018-01-25        2018-03-07     
 #> # ℹ more rows
 #> # ℹ 3 more variables: drug_restart_180 <chr>, drug_restart_365 <chr>,
 #> #   drug_restart_inf <chr>

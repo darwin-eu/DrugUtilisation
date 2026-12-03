@@ -94,9 +94,8 @@ result <- cdm$cohort1 |>
 #> ! no non-missing arguments to min; returning Inf
 
 tableDrugRestart(result)
-#> cdm_name, cohort_name, variable_name, follow_up_days, censor_date,
-#> cohort_table_name, incident, restrict_to_first_discontinuation, and
-#> switch_cohort_table are missing in `columnOrder`, will be added last.
+#> cdm_name, cohort_name, and variable_name are missing in `columnOrder`, will be
+#> added last.
 
 
   

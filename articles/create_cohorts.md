@@ -44,7 +44,7 @@ library(dplyr, warn.conflicts = FALSE)
 
 cdm <- mockDrugUtilisation(numberIndividuals = 100, source = "duckdb")
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/Rtmpp4TQSB/duckdb
+#> ℹ /tmp/RtmpIMnTUa/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.
@@ -262,7 +262,7 @@ a single exposure as the records overlap each other:
 cdm$drug_exposure |>
   filter(drug_concept_id %in% !!codes$acetaminophen & person_id == 69)
 #> # A query:  ?? x 23
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #> # ℹ 23 variables: drug_exposure_id <int>, person_id <int>,
 #> #   drug_concept_id <int>, drug_exposure_start_date <date>,
 #> #   drug_exposure_end_date <date>, drug_type_concept_id <int>, quantity <dbl>,
@@ -277,7 +277,7 @@ cdm$drug_exposure |>
 cdm$acetaminophen_cohort |>
   filter(subject_id == 69)
 #> # A query:  ?? x 4
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #> # ℹ 4 variables: cohort_definition_id <int>, subject_id <int>,
 #> #   cohort_start_date <date>, cohort_end_date <date>
 ```
@@ -303,7 +303,7 @@ We can see this particular case of this individual:
 cdm$drug_exposure |>
   filter(drug_concept_id %in% !!codes$acetaminophen & person_id == 50)
 #> # A query:  ?? x 23
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>   drug_exposure_id person_id drug_concept_id drug_exposure_start_date
 #>              <int>     <int>           <int> <date>                  
 #> 1              153        50         2905077 2009-02-05              
@@ -328,7 +328,7 @@ episodes.
 cdm$acetaminophen_cohort |>
   filter(subject_id == 50)
 #> # A query:  ?? x 4
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>   cohort_definition_id subject_id cohort_start_date cohort_end_date
 #>                  <int>      <int> <date>            <date>         
 #> 1                    1         50 2009-02-05        2009-07-16     
@@ -459,7 +459,7 @@ cdm2 <- mockDrugUtilisation(drug_exposure = tibble(
   drug_exposure_end_date = as.Date(c("2020-01-30", "2020-02-15"))
 ), source = "duckdb")
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/Rtmpp4TQSB/duckdb
+#> ℹ /tmp/RtmpIMnTUa/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.
@@ -468,7 +468,7 @@ cdm2 <- mockDrugUtilisation(drug_exposure = tibble(
 #> ℹ See ?duckdb_storage for details and alternatives.
 cdm2$drug_exposure
 #> # A query:  ?? x 23
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>   drug_exposure_id person_id drug_concept_id drug_exposure_start_date
 #>              <int>     <int>           <int> <date>                  
 #> 1                1         1         1125360 2020-01-01              
@@ -551,10 +551,10 @@ January to 26th of February:
 
 cdm2$dus_cohort
 #> # A query:  ?? x 4
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>   cohort_definition_id subject_id cohort_start_date cohort_end_date
 #>                  <int>      <int> <date>            <date>         
-#> 1                    1          1 2020-01-01        2020-02-26
+#> 1                    1          1 2020-01-01        2020-02-15
 ```
 
 Please note that this does not change the data in drug_exposure, so if
@@ -573,7 +573,7 @@ cdm2$dus_cohort |>
 #> $ cohort_definition_id       <int> 1
 #> $ subject_id                 <int> 1
 #> $ cohort_start_date          <date> 2020-01-01
-#> $ cohort_end_date            <date> 2020-02-26
+#> $ cohort_end_date            <date> 2020-02-15
 #> $ days_exposed_acetaminophen <int> 46
 ```
 
@@ -613,19 +613,19 @@ criteria:
 
 cdm$acetaminophen_cohort
 #> # A query:  ?? x 4
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>    cohort_definition_id subject_id cohort_start_date cohort_end_date
 #>                   <int>      <int> <date>            <date>         
-#>  1                    1         84 2022-12-13        2022-12-14     
-#>  2                    1         22 2004-12-23        2005-06-17     
-#>  3                    1         65 1995-04-25        2004-07-01     
-#>  4                    1         14 2021-02-06        2021-03-15     
-#>  5                    1         27 1970-05-28        1972-10-28     
-#>  6                    1         27 1974-09-09        1976-01-10     
-#>  7                    1         50 2009-02-05        2009-07-16     
-#>  8                    1         50 2010-10-24        2015-07-12     
-#>  9                    1         73 2015-03-11        2015-06-17     
-#> 10                    1         73 2017-11-18        2018-12-11     
+#>  1                    1         11 2014-12-17        2015-07-05     
+#>  2                    1         11 2018-02-26        2018-02-28     
+#>  3                    1         98 1972-02-29        1972-11-04     
+#>  4                    1         13 1986-11-20        1987-02-12     
+#>  5                    1         26 1994-12-01        1995-04-02     
+#>  6                    1         66 2017-09-11        2017-09-23     
+#>  7                    1         85 2014-03-12        2014-04-11     
+#>  8                    1         43 2008-12-22        2009-07-31     
+#>  9                    1         12 2005-11-10        2012-03-21     
+#> 10                    1          3 2014-03-17        2015-03-01     
 #> # ℹ more rows
 ```
 
@@ -744,19 +744,19 @@ criteria:
 
 cdm$acetaminophen_cohort
 #> # A query:  ?? x 4
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>    cohort_definition_id subject_id cohort_start_date cohort_end_date
 #>                   <int>      <int> <date>            <date>         
-#>  1                    1         84 2022-12-13        2022-12-14     
-#>  2                    1         22 2004-12-23        2005-06-17     
-#>  3                    1         65 1995-04-25        2004-07-01     
-#>  4                    1         14 2021-02-06        2021-03-15     
-#>  5                    1         27 1970-05-28        1972-10-28     
-#>  6                    1         50 2009-02-05        2009-07-16     
-#>  7                    1         73 2015-03-11        2015-06-17     
-#>  8                    1         33 2017-01-04        2019-09-13     
-#>  9                    1         44 2014-09-30        2018-07-26     
-#> 10                    1          9 2007-07-03        2009-03-04     
+#>  1                    1         11 2014-12-17        2015-07-05     
+#>  2                    1         98 1972-02-29        1972-11-04     
+#>  3                    1         13 1986-11-20        1987-02-12     
+#>  4                    1         26 1994-12-01        1995-04-02     
+#>  5                    1         66 2017-09-11        2017-09-23     
+#>  6                    1         85 2014-03-12        2014-04-11     
+#>  7                    1         43 2008-12-22        2009-07-31     
+#>  8                    1         12 2005-11-10        2012-03-21     
+#>  9                    1          3 2014-03-17        2015-03-01     
+#> 10                    1         24 2014-03-28        2014-08-09     
 #> # ℹ more rows
 ```
 
@@ -820,19 +820,19 @@ criteria:
 
 cdm$acetaminophen_cohort
 #> # A query:  ?? x 4
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>    cohort_definition_id subject_id cohort_start_date cohort_end_date
 #>                   <int>      <int> <date>            <date>         
-#>  1                    1          2 1998-05-20        2012-04-20     
-#>  2                    1          3 2014-03-17        2015-03-01     
-#>  3                    1          9 2007-07-03        2009-03-04     
-#>  4                    1         11 2014-12-17        2015-07-05     
-#>  5                    1         12 2005-11-10        2012-03-21     
-#>  6                    1         13 1986-11-20        1987-02-12     
-#>  7                    1         15 1972-01-05        1983-04-19     
-#>  8                    1         18 2011-04-22        2013-11-13     
-#>  9                    1         24 2014-03-28        2014-08-09     
-#> 10                    1         27 1970-05-28        1972-10-28     
+#>  1                    1         11 2014-12-17        2015-07-05     
+#>  2                    1         98 1972-02-29        1972-11-04     
+#>  3                    1         13 1986-11-20        1987-02-12     
+#>  4                    1         66 2017-09-11        2017-09-23     
+#>  5                    1         85 2014-03-12        2014-04-11     
+#>  6                    1         12 2005-11-10        2012-03-21     
+#>  7                    1          3 2014-03-17        2015-03-01     
+#>  8                    1         24 2014-03-28        2014-08-09     
+#>  9                    1         73 2015-03-11        2015-06-17     
+#> 10                    1         75 1998-10-20        2004-07-25     
 #> # ℹ more rows
 ```
 
@@ -903,19 +903,19 @@ criteria:
 
 cdm$acetaminophen_cohort
 #> # A query:  ?? x 4
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1/:memory:]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2/:memory:]
 #>    cohort_definition_id subject_id cohort_start_date cohort_end_date
 #>                   <int>      <int> <date>            <date>         
-#>  1                    1          3 2014-03-17        2015-03-01     
-#>  2                    1          9 2007-07-03        2009-03-04     
-#>  3                    1         11 2014-12-17        2015-07-05     
+#>  1                    1         11 2014-12-17        2015-07-05     
+#>  2                    1         66 2017-09-11        2017-09-23     
+#>  3                    1         85 2014-03-12        2014-04-11     
 #>  4                    1         12 2005-11-10        2012-03-21     
-#>  5                    1         18 2011-04-22        2013-11-13     
+#>  5                    1          3 2014-03-17        2015-03-01     
 #>  6                    1         24 2014-03-28        2014-08-09     
-#>  7                    1         29 2016-04-02        2019-11-13     
-#>  8                    1         33 2017-01-04        2019-09-13     
-#>  9                    1         34 2009-06-19        2009-06-28     
-#> 10                    1         38 2010-12-18        2016-08-26     
+#>  7                    1         73 2015-03-11        2015-06-17     
+#>  8                    1         34 2009-06-19        2009-06-28     
+#>  9                    1         93 2006-09-22        2008-01-06     
+#> 10                    1          9 2007-07-03        2009-03-04     
 #> # ℹ more rows
 ```
 

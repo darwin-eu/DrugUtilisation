@@ -78,8 +78,8 @@ addIndication(
 - restrictIncident:
 
   Whether to include only target cohort records that start during the
-  analysis period. If `FALSE`, all target cohort records that overlap
-  with the study period will be included.
+  analysis period. If FALSE, all target cohort records that overlap with
+  the study period will be included.
 
 ## Value
 
@@ -96,7 +96,7 @@ library(CDMConnector)
 
 cdm <- mockDrugUtilisation(source = "duckdb")
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/RtmpyJ0o4R/duckdb
+#> ℹ /tmp/RtmpCZVeE5/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.

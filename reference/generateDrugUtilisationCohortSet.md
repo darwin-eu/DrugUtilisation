@@ -90,13 +90,13 @@ cdm <- generateDrugUtilisationCohortSet(cdm = cdm,
 
 cdm$drug_cohorts |>
   glimpse()
-#> Rows: 14
+#> Rows: 8
 #> Columns: 6
-#> $ cohort_definition_id <int> 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2
-#> $ subject_id           <int> 1, 2, 4, 6, 7, 9, 10, 1, 2, 6, 7, 7, 8, 10
-#> $ cohort_start_date    <date> 2021-06-15, 1976-07-24, 2019-04-15, 2021-03-02, 2…
-#> $ cohort_end_date      <date> 2021-07-02, 1987-10-01, 2019-05-16, 2021-03-31, 2…
-#> $ number_exposures     <int> 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
-#> $ days_prescribed      <int> 43, 4087, 32, 30, 652, 19, 1, 88, 4534, 260, 157…
+#> $ cohort_definition_id <int> 1, 1, 1, 2, 2, 2, 2, 2
+#> $ subject_id           <int> 2, 8, 8, 1, 4, 8, 10, 10
+#> $ cohort_start_date    <date> 2010-12-02, 2006-05-06, 1994-10-03, 2004-07-06, 2…
+#> $ cohort_end_date      <date> 2012-08-07, 2009-02-08, 2005-03-18, 2008-09-08, 2…
+#> $ number_exposures     <int> 1, 1, 1, 2, 1, 2, 1, 2
+#> $ days_prescribed      <int> 615, 1010, 3820, 2862, 606, 9121, 171, 598
 # }
 ```

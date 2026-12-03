@@ -101,8 +101,7 @@ result <- cdm$my_cohort |>
 #> Getting PPC over 365 days following first cohort entry
 
 tableProportionOfPatientsCovered(result)
-#> cdm_name, cohort_name, variable_name, variable_level, and cohort_table_name are
-#> missing in `columnOrder`, will be added last.
+#> cdm_name and cohort_name are missing in `columnOrder`, will be added last.
 #> ℹ <ppc>% has not been formatted.
 #> ℹ <ppc_lower>% has not been formatted.
 #> ℹ <ppc_upper>% has not been formatted.

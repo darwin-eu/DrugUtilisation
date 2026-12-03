@@ -90,12 +90,12 @@ result <- summariseDoseCoverage(cdm, 1125315)
 #> • daily_dose: count_missing, percentage_missing, mean, sd, q25, median, q75
 #> ! Table is collected to memory as not all requested estimates are supported on
 #>   the database side.
-#> → Start summary of data, at 2026-08-24 09:43:14.206169
-#> ✔ Summary finished, at 2026-08-24 09:43:14.622493
+#> → Start summary of data, at 2026-12-03 10:01:17.699119
+#> ✔ Summary finished, at 2026-12-03 10:01:17.942308
 
 tableDoseCoverage(result)
-#> cdm_name, ingredient_name, variable_name, variable_level, estimate_name, and
-#> sample_size are missing in `columnOrder`, will be added last.
+#> cdm_name, ingredient_name, variable_name, and estimate_name are missing in
+#> `columnOrder`, will be added last.
 
 
   

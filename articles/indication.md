@@ -84,10 +84,10 @@ cdm[["acetaminophen_users"]] |>
 #> Rows: ??
 #> Columns: 5
 #> $ cohort_definition_id <int> 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1…
-#> $ subject_id           <int> 101, 114, 784, 784, 820, 820, 1070, 1079, 1246, 1…
-#> $ cohort_start_date    <date> 1986-12-21, 2018-08-24, 1967-11-18, 1970-12-22, …
-#> $ cohort_end_date      <date> 1987-01-04, 2018-09-07, 1967-11-25, 1970-12-29, …
-#> $ indication_m30_to_0  <chr> "none", "none", "bronchitis", "none", "none", "br…
+#> $ subject_id           <int> 40, 95, 202, 289, 489, 545, 639, 830, 830, 962, 9…
+#> $ cohort_start_date    <date> 1972-02-28, 1973-11-04, 2014-11-18, 1961-01-04, …
+#> $ cohort_end_date      <date> 1972-03-06, 1973-11-11, 2014-12-02, 1961-01-18, …
+#> $ indication_m30_to_0  <chr> "none", "bronchitis", "none", "none", "none", "no…
 ```
 
 We can see that individuals are classified as having sinusistis (without
@@ -100,7 +100,7 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_m30_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1//tmp/Rtmp18lQHF/file224c3a55c7e0.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
 #>   indication_m30_to_0          n
 #>   <chr>                    <dbl>
 #> 1 bronchitis                2527
@@ -129,14 +129,14 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_m30_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1//tmp/Rtmp18lQHF/file224c3a55c7e0.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
 #>   indication_m30_to_0          n
 #>   <chr>                    <dbl>
 #> 1 bronchitis                2527
 #> 2 sinusitis                   18
-#> 3 bronchitis and sinusitis     3
-#> 4 none                         7
-#> 5 unknown                  11344
+#> 3 unknown                  11344
+#> 4 bronchitis and sinusitis     3
+#> 5 none                         7
 ```
 
 We can add indications for multiple time windows. Unsurprisingly we find
@@ -156,7 +156,7 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_0_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1//tmp/Rtmp18lQHF/file224c3a55c7e0.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
 #>   indication_0_to_0     n
 #>   <chr>             <dbl>
 #> 1 bronchitis         2524
@@ -167,26 +167,26 @@ cdm[["acetaminophen_users"]] |>
   group_by(indication_m30_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1//tmp/Rtmp18lQHF/file224c3a55c7e0.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
 #>   indication_m30_to_0          n
 #>   <chr>                    <dbl>
-#> 1 sinusitis                   18
-#> 2 bronchitis                2527
+#> 1 bronchitis                2527
+#> 2 sinusitis                   18
 #> 3 unknown                  11344
-#> 4 bronchitis and sinusitis     3
-#> 5 none                         7
+#> 4 none                         7
+#> 5 bronchitis and sinusitis     3
 cdm[["acetaminophen_users"]] |>
   group_by(indication_m365_to_0) |>
   tally()
 #> # A query:  ?? x 2
-#> # Database: DuckDB 1.5.5 [unknown@Linux 6.17.0-1022-azure:R 4.6.1//tmp/Rtmp18lQHF/file224c3a55c7e0.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKDlZSb/file26683387c71.duckdb]
 #>   indication_m365_to_0         n
 #>   <chr>                    <dbl>
-#> 1 sinusitis                  211
-#> 2 bronchitis                2615
-#> 3 bronchitis and sinusitis   101
-#> 4 none                         4
-#> 5 unknown                  10968
+#> 1 bronchitis                2615
+#> 2 sinusitis                  211
+#> 3 unknown                  10968
+#> 4 bronchitis and sinusitis   101
+#> 5 none                         4
 ```
 
 ### Summarise indications with summariseIndication()

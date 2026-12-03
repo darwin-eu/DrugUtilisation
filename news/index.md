@@ -1,5 +1,16 @@
 # Changelog
 
+## DrugUtilisation 1.4.0
+
+CRAN release: 2026-11-29
+
+- Create dose cohort functions
+  ([`generateDoseCohortSet()`](https://darwin-eu.github.io/DrugUtilisation/reference/generateDoseCohortSet.md)
+  and
+  [`doseCohort()`](https://darwin-eu.github.io/DrugUtilisation/reference/generateDoseCohortSet.md))
+  by [@catalamarti](https://github.com/catalamarti) in
+  [\#761](https://github.com/darwin-eu/DrugUtilisation/issues/761)
+
 ## DrugUtilisation 1.3.1
 
 CRAN release: 2026-08-21

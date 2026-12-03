@@ -43,8 +43,10 @@
 <url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/erafyCohort.html</loc></url>
 <url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/gapEraDoc.html</loc></url>
 <url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/generateAtcCohortSet.html</loc></url>
+<url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/generateDoseCohortSet.html</loc></url>
 <url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/generateDrugUtilisationCohortSet.html</loc></url>
 <url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/generateIngredientCohortSet.html</loc></url>
+<url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/getCommonIngredient.html</loc></url>
 <url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/inObservationDoc.html</loc></url>
 <url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/incidentDoc.html</loc></url>
 <url><loc>https://darwin-eu.github.io/DrugUtilisation/reference/index.html</loc></url>

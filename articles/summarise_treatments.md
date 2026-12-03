@@ -160,9 +160,8 @@ result_mutually_exc <- summariseTreatment(
 #> ℹ Summarising medications.
 
 tableTreatment(result = result_not_mutually_exc)
-#> cdm_name, cohort_name, variable_name, window_name, censor_date,
-#> cohort_table_name, in_observation, index_date, mutually_exclusive, and
-#> treatment_cohort_name are missing in `columnOrder`, will be added last.
+#> cdm_name, cohort_name, and variable_name are missing in `columnOrder`, will be
+#> added last.
 ```
 
 [TABLE]
@@ -170,9 +169,8 @@ tableTreatment(result = result_not_mutually_exc)
 ``` r
 
 tableTreatment(result = result_mutually_exc)
-#> cdm_name, cohort_name, variable_name, window_name, censor_date,
-#> cohort_table_name, in_observation, index_date, mutually_exclusive, and
-#> treatment_cohort_name are missing in `columnOrder`, will be added last.
+#> cdm_name, cohort_name, and variable_name are missing in `columnOrder`, will be
+#> added last.
 ```
 
 [TABLE]
@@ -201,9 +199,8 @@ user preferences.
 ``` r
 
 tableTreatment(result = results)
-#> cdm_name, cohort_name, variable_name, window_name, censor_date,
-#> cohort_table_name, in_observation, index_date, mutually_exclusive, and
-#> treatment_cohort_name are missing in `columnOrder`, will be added last.
+#> cdm_name, cohort_name, and variable_name are missing in `columnOrder`, will be
+#> added last.
 ```
 
 [TABLE]

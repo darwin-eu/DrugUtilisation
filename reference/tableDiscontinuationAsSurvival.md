@@ -99,39 +99,46 @@ result <- summariseDiscontinuationAsSurvival(cdm$cohort1)
 #> ℹ Preparing discontinuation (outcome) cohort.
 #> ℹ Estimate single event survival for cohort: cohort_1 and outcome:
 #>   discontinuation_of_cohort_1.
+#> ℹ `outcomeWashout` was not provided and defaults to "Inf".
+#> ℹ People with any outcome before target cohort entry will be excluded from the
+#>   analysis.
 #> ℹ Getting survival for target cohort 'cohort_1' and outcome cohort
 #>   'discontinuation_of_cohort_1'
 #> Getting overall estimates
 #> `eventgap`, `outcome_washout`, `censor_on_cohort_exit`, `follow_up_days`, and
 #> `minimum_survival_days` cast to character.
-#> ✔ Discontinuation analysis for cohort_1 completed in 2s.
+#> ✔ Discontinuation analysis for cohort_1 completed in 1s.
 #> ℹ Calculating discontinuation for cohort_2.
 #> ℹ Subsetting table to cohort of interest.
 #> ℹ Preparing discontinuation (outcome) cohort.
 #> ℹ Estimate single event survival for cohort: cohort_2 and outcome:
 #>   discontinuation_of_cohort_2.
+#> ℹ `outcomeWashout` was not provided and defaults to "Inf".
+#> ℹ People with any outcome before target cohort entry will be excluded from the
+#>   analysis.
 #> ℹ Getting survival for target cohort 'cohort_2' and outcome cohort
 #>   'discontinuation_of_cohort_2'
 #> Getting overall estimates
 #> `eventgap`, `outcome_washout`, `censor_on_cohort_exit`, `follow_up_days`, and
 #> `minimum_survival_days` cast to character.
-#> ✔ Discontinuation analysis for cohort_2 completed in 2s.
+#> ✔ Discontinuation analysis for cohort_2 completed in 1s.
 #> ℹ Calculating discontinuation for cohort_3.
 #> ℹ Subsetting table to cohort of interest.
 #> ℹ Preparing discontinuation (outcome) cohort.
 #> ℹ Estimate single event survival for cohort: cohort_3 and outcome:
 #>   discontinuation_of_cohort_3.
+#> ℹ `outcomeWashout` was not provided and defaults to "Inf".
+#> ℹ People with any outcome before target cohort entry will be excluded from the
+#>   analysis.
 #> ℹ Getting survival for target cohort 'cohort_3' and outcome cohort
 #>   'discontinuation_of_cohort_3'
 #> Getting overall estimates
 #> `eventgap`, `outcome_washout`, `censor_on_cohort_exit`, `follow_up_days`, and
 #> `minimum_survival_days` cast to character.
-#> ✔ Discontinuation analysis for cohort_3 completed in 2s.
+#> ✔ Discontinuation analysis for cohort_3 completed in 1s.
 
 tableDiscontinuationAsSurvival(result)
-#> cdm_name, cohort_name, cohort_survival_version, competing_outcome,
-#> estimate_gap, event_gap, and follow_up_days are missing in `columnOrder`, will
-#> be added last.
+#> cdm_name and cohort_name are missing in `columnOrder`, will be added last.
 
 
   

@@ -54,7 +54,7 @@ cdm <- mockCdmFromDataset(datasetName = "GiBleed", source = "duckdb")
 #> ℹ Creating local <cdm_reference> object.
 #> ℹ Inserting <cdm_reference> into duckdb.
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/RtmpyJ0o4R/duckdb
+#> ℹ /tmp/RtmpCZVeE5/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.
@@ -63,17 +63,17 @@ cdm <- mockCdmFromDataset(datasetName = "GiBleed", source = "duckdb")
 #> ℹ See ?duckdb_storage for details and alternatives.
 
 timings <- benchmarkDrugUtilisation(cdm)
-#> 24-08-2026 09:41:21 Benchmark get necessary concepts
-#> 24-08-2026 09:41:22 Benchmark generateDrugUtilisation
-#> 24-08-2026 09:41:24 Benchmark generateDrugUtilisation with numberExposures and
+#> 03-12-2026 10:00:08 Benchmark get necessary concepts
+#> 03-12-2026 10:00:08 Benchmark generateDrugUtilisation
+#> 03-12-2026 10:00:10 Benchmark generateDrugUtilisation with numberExposures and
 #> daysPrescribed
-#> 24-08-2026 09:41:27 Benchmark require
-#> 24-08-2026 09:41:29 Benchmark generateIngredientCohortSet
-#> 24-08-2026 09:41:33 Benchmark summariseDrugUtilisation
-#> 24-08-2026 09:41:38 Benchmark summariseDrugRestart
-#> 24-08-2026 09:41:40 Benchmark summariseProportionOfPatientsCovered
-#> 24-08-2026 09:41:41 Benchmark summariseTreatment
-#> 24-08-2026 09:41:45 Benchmark drop created tables
+#> 03-12-2026 10:00:11 Benchmark require
+#> 03-12-2026 10:00:12 Benchmark generateIngredientCohortSet
+#> 03-12-2026 10:00:15 Benchmark summariseDrugUtilisation
+#> 03-12-2026 10:00:18 Benchmark summariseDrugRestart
+#> 03-12-2026 10:00:19 Benchmark summariseProportionOfPatientsCovered
+#> 03-12-2026 10:00:19 Benchmark summariseTreatment
+#> 03-12-2026 10:00:22 Benchmark drop created tables
 
 timings
 #> # A tibble: 10 × 13

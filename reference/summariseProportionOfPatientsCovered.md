@@ -66,16 +66,16 @@ tidy(result)
 #> # A tibble: 1,098 × 11
 #>    cdm_name cohort_name variable_name variable_level time  outcome_count
 #>    <chr>    <chr>       <chr>         <chr>          <chr>         <int>
-#>  1 DUS MOCK cohort_1    overall       overall        0                42
-#>  2 DUS MOCK cohort_1    overall       overall        1                42
-#>  3 DUS MOCK cohort_1    overall       overall        2                41
-#>  4 DUS MOCK cohort_1    overall       overall        3                41
-#>  5 DUS MOCK cohort_1    overall       overall        4                41
-#>  6 DUS MOCK cohort_1    overall       overall        5                41
-#>  7 DUS MOCK cohort_1    overall       overall        6                41
-#>  8 DUS MOCK cohort_1    overall       overall        7                41
-#>  9 DUS MOCK cohort_1    overall       overall        8                41
-#> 10 DUS MOCK cohort_1    overall       overall        9                41
+#>  1 DUS MOCK cohort_1    overall       overall        0                30
+#>  2 DUS MOCK cohort_1    overall       overall        1                30
+#>  3 DUS MOCK cohort_1    overall       overall        2                30
+#>  4 DUS MOCK cohort_1    overall       overall        3                30
+#>  5 DUS MOCK cohort_1    overall       overall        4                30
+#>  6 DUS MOCK cohort_1    overall       overall        5                29
+#>  7 DUS MOCK cohort_1    overall       overall        6                28
+#>  8 DUS MOCK cohort_1    overall       overall        7                27
+#>  9 DUS MOCK cohort_1    overall       overall        8                26
+#> 10 DUS MOCK cohort_1    overall       overall        9                26
 #> # ℹ 1,088 more rows
 #> # ℹ 5 more variables: denominator_count <int>, ppc <dbl>, ppc_lower <dbl>,
 #> #   ppc_upper <dbl>, cohort_table_name <chr>

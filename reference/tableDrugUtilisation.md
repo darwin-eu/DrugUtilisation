@@ -99,9 +99,7 @@ drugUse <- cdm$dus_cohort |>
   summariseDrugUtilisation(ingredientConceptId = 1125315)
 
 tableDrugUtilisation(drugUse)
-#> cdm_name, cohort_name, variable_level, censor_date, cohort_table_name, gap_era,
-#> index_date, and restrict_incident are missing in `columnOrder`, will be added
-#> last.
+#> cdm_name and cohort_name are missing in `columnOrder`, will be added last.
 
 
   

@@ -84,8 +84,8 @@ summariseIndication(
 - restrictIncident:
 
   Whether to include only target cohort records that start during the
-  analysis period. If `FALSE`, all target cohort records that overlap
-  with the study period will be included.
+  analysis period. If FALSE, all target cohort records that overlap with
+  the study period will be included.
 
 ## Value
 
@@ -101,7 +101,7 @@ library(CDMConnector)
 
 cdm <- mockDrugUtilisation(source = "duckdb")
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/RtmpyJ0o4R/duckdb
+#> ℹ /tmp/RtmpCZVeE5/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.
@@ -143,7 +143,7 @@ cdm$drug_cohort |>
 #> $ variable_level   <chr> "asthma", "asthma", "headache", "headache", "asthma a…
 #> $ estimate_name    <chr> "count", "percentage", "count", "percentage", "count"…
 #> $ estimate_type    <chr> "integer", "percentage", "integer", "percentage", "in…
-#> $ estimate_value   <chr> "1", "16.66667", "1", "16.66667", "0", "0", "0", "0",…
+#> $ estimate_value   <chr> "3", "23.07692", "3", "23.07692", "2", "15.38462", "1…
 #> $ additional_name  <chr> "window_name", "window_name", "window_name", "window_…
 #> $ additional_level <chr> "-inf to 0", "-inf to 0", "-inf to 0", "-inf to 0", "…
 # }

@@ -219,6 +219,9 @@ hierarchies
   : Generate a set of drug cohorts based on drug ingredients
 - [`generateAtcCohortSet()`](https://darwin-eu.github.io/DrugUtilisation/reference/generateAtcCohortSet.md)
   : Generate a set of drug cohorts based on ATC classification
+- [`generateDoseCohortSet()`](https://darwin-eu.github.io/DrugUtilisation/reference/generateDoseCohortSet.md)
+  [`doseCohort()`](https://darwin-eu.github.io/DrugUtilisation/reference/generateDoseCohortSet.md)
+  : Generate a set of drug cohorts based on daily dose
 - [`erafyCohort()`](https://darwin-eu.github.io/DrugUtilisation/reference/erafyCohort.md)
   : Erafy a cohort_table collapsing records separated gapEra days or
   less.
@@ -415,6 +418,11 @@ certain time
 
 Functions to assess coverage for the diferent ingredients and document
 how daily dose is calculated
+
+- [`getCommonIngredient()`](https://darwin-eu.github.io/DrugUtilisation/reference/getCommonIngredient.md)
+  :
+
+  Get ingredients from a certain `conceptSet`
 
 - [`patternsWithFormula`](https://darwin-eu.github.io/DrugUtilisation/reference/patternsWithFormula.md)
   : Patterns valid to compute daily dose with the associated formula.
